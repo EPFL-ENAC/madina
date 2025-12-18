@@ -28,6 +28,7 @@ dependencies = [
     "Rtree",
     "psutil",
     "ipython",
-    "ipykernel", 
+    "ipykernel",
+    "networkx",
 ]
 
